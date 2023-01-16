@@ -1,3 +1,5 @@
+<pre>
+
 *.[*].Black
 *.PUTIN
 *.znto
@@ -5192,3 +5194,5 @@ _ryp
 *.blocatto
 *.8lock8
 *.777
+
+</pre>
